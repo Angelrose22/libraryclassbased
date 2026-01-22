@@ -1,0 +1,42 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+<div class="containter p-5 w-50 mt-5  mx-auto text-danger text-center border border-3 border-danger">
+
+
+    <h1>Addbooks</h1>
+
+    <form method="post" enctype="multipart/form-data">
+        {%  csrf_token  %}
+         {{ form|crispy}}
+
+
+<br><br>
+        <input type="submit" class="btn btn-danger">
+    </form>
+
+   <div class="mb-3">
+        <h3>books is {{result}}</h3>
+
+   </div>
+
+
+
+</div>
+{% endblock %}
+
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--{% load static %}-->
+<!--<link rel="stylesheet" href="{% static 'css/style.css' %}">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Title</title>-->
+<!--</head>-->
+<!--<body>-->
+<!--<h1>Add Books</h1>-->
+<!--<img src="{%static 'images/metal candle.jpg' %}" height="600px" width="100%">-->
+
+<!--</body>-->
+<!--</html>-->

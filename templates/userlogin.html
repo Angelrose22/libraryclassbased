@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% load crispy_forms_tags %}
+
+{% block content %}
+<div class="containter p-5 w-50 mt-5  mx-auto text-danger text-center border border-3 border-danger">
+
+
+    <h1>Login Page</h1>
+
+    <form method="post" >
+        {%  csrf_token  %}
+         {{ form|crispy}}
+
+
+<br><br>
+        <input type="submit" class="btn btn-danger">
+    </form>
+
+
+{% if messages %}
+<ul class="messages">
+    {% for message in messages %}
+    <li{% if message.tags %} class="{{ message.tags }}"{% endif %}>{{ message }}</li>
+    {% endfor %}
+</ul>
+{% endif %}
+
+
+</div>
+{% endblock %}
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--{% load static %}-->
+<!--<link rel="stylesheet" href="{% static 'css/style.css' %}">-->
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title></title>-->
+<!--</head>-->
+<!--<body>-->
+<!--<h1>login page</h1>-->
+<!--<img src="{%static 'images/metal candle.jpg' %}" height="600px" width="100%">-->
+
+<!--</body>-->
+<!--</html>-->

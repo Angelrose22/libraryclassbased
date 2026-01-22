@@ -1,0 +1,78 @@
+{% extends 'base.html' %}
+{% load static %}
+{% block content %}
+
+<div class="container text-center w-50 p-5 mt-5 border border-3 ">
+    <h1>Welcome to Library app</h1>
+    {% if user.is_authenticated %}
+    {{ user.username}}
+    {% else %}
+    Guest
+    {% endif %}
+</div>
+
+{% endblock %}
+<!--<!DOCTYPE html>-->
+<!--<html lang="en">-->
+<!--{% load static %}-->
+<!--<link rel="stylesheet" href="{% static 'css/style.css' %}">-->
+<!--    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">-->
+
+<!--<head>-->
+<!--    <meta charset="UTF-8">-->
+<!--    <title>Title</title>-->
+<!--</head>-->
+<!--<body>-->
+
+<!--<nav class="navbar navbar-expand-lg navbar-light bg-light">-->
+<!--  <div class="container-fluid">-->
+<!--    <a class="navbar-brand" href="#"><i>Library</i></a>-->
+<!--    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">-->
+<!--      <span class="navbar-toggler-icon"></span>-->
+<!--    </button>-->
+<!--    <div class="collapse navbar-collapse" id="navbarSupportedContent">-->
+<!--      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">-->
+<!--        <li class="nav-item">-->
+<!--          <a class="nav-link active" aria-current="page" href="{% url 'company:home' %}">Home</a>-->
+<!--        </li>-->
+<!--        <li class="nav-item">-->
+<!--          <a class="nav-link active" href="{% url 'company:addbooks' %}">Addbooks</a>-->
+<!--        </li>-->
+<!--            <li class="nav-item">-->
+<!--          <a class="nav-link active" href="{% url 'company:viewbooks' %}">Viewbooks</a>-->
+<!--        </li>-->
+<!--             <li class="nav-item">-->
+<!--          <a class="nav-link active" href="{% url 'company:register' %}">Register</a>-->
+<!--        </li>-->
+<!--             <li class="nav-item">-->
+<!--          <a class="nav-link active" href="{% url 'company:userlogin' %}">Userlogin</a>-->
+<!--        </li>-->
+<!--             <li class="nav-item">-->
+<!--          <a class="nav-link active" href="{% url 'company:userlogout' %}">Userlogout</a>-->
+<!--        </li>-->
+
+
+
+
+
+<!--      <form class="d-flex ">-->
+<!--        <input class="form-control " type="search" placeholder="Search" aria-label="Search">-->
+<!--        <button class="btn btn-outline-success " type="submit">Search</button>-->
+<!--      </form>-->
+<!--    </div>-->
+<!--  </div>-->
+<!--</nav>-->
+<!--<h1><b><i>Welcome to Library App</i></b></h1>-->
+<!--<img src="{%static 'images/metal candle.jpg' %}" height="600px" width="100%">-->
+
+<!--&lt;!&ndash;<a href="{% url 'company:home' %}">link to home </a>&ndash;&gt;-->
+<!--&lt;!&ndash;<a href="{% url 'company:addbooks' %}">link to addbooks </a>&ndash;&gt;-->
+<!--&lt;!&ndash;<a href="{% url 'company:viewbooks' %}">link to viewbooks</a>&ndash;&gt;-->
+<!--&lt;!&ndash;<a href="{% url 'company:register' %}">link to register</a>&ndash;&gt;-->
+<!--&lt;!&ndash;<a href="{% url 'company:userlogin' %}">link to userlogin</a>&ndash;&gt;-->
+<!--&lt;!&ndash;<a href="{% url 'company:userlogout' %}">link to userlogout</a>&ndash;&gt;-->
+
+<!--</body>-->
+<!--</html>-->
+
+
